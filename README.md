@@ -160,7 +160,7 @@ Note: This is a suggested structure. Actual filenames and folders may differ dep
 
 Step 1: Clone the Repository
 
-git clone https://github.com/your-username/AI-Credit-Risk-Scoring.git
+
 
 Step 2: Navigate to the Project Directory
 
